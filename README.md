@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:990906,45:e35a28,100:ffc038&height=155&section=header&text=Hector%20Igna-Igboko&fontSize=38&fontColor=ffffff&animation=twinkling" alt="Hector Igna-Igboko" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:990906,45:e35a28,100:ffc038&height=160&section=header&text=Hector%20Igna-Igboko&fontSize=38&fontColor=ffffff&animation=twinkling" alt="Hector Igna-Igboko" width="100%" />
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=22&duration=2400&pause=650&color=E35A28&center=true&vCenter=true&width=640&lines=Full-Stack+Web+Architect;Data+Pipelines+%26+Analytics+Engine;AI+Agents+%26+Workflow+Automation;Turning+Raw+Data+Into+Products" alt="Animated Role Banner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=22&duration=2300&pause=600&color=E35A28&center=true&vCenter=true&width=660&lines=Full-Stack+Web+Developer+%26+Data+Engineer;Scalable+APIs+%2C+Dashboards+%26+ETL+Pipelines;AI+Integration+%2C+Automation+%26+Clean+UI%2FUX;Turning+Complex+Workflows+Into+Products" alt="Animated Role Banner" />
 </p>
 
 <p>
@@ -11,6 +11,12 @@
   <a href="https://github.com/higna"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/hector-ignatius"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:higboko@gmail.com"><img src="https://img.shields.io/badge/Email-e35a28?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Build%20%26%20Collaborate-16A34A?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Stack-Full--Stack%20%7C%20Data%20%7C%20AI-b80c09?style=flat-square" alt="Stack" />
+  <img src="https://img.shields.io/badge/Automation-ETL%20%7C%20Playwright%20%7C%20Gemini-e35a28?style=flat-square" alt="Automation" />
 </p>
 
 <br>
@@ -21,30 +27,34 @@
 
 <br>
 
-### ⚡ What I Build
+> **Full-Stack Developer & Data Engineer** building production web applications, scalable data pipelines, AI-powered tools, and workflow automations with clean architecture and practical UI/UX.
+
+<br>
+
+### ⚡ Core Capabilities
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 Full-Stack Applications</h4>
-      <p>End-to-end web platforms, role-based portals, OAuth/auth flows, and responsive storefronts built with clean architecture.</p>
+      <h4>🌐 Full-Stack Engineering</h4>
+      <p>End-to-end web apps, role-based dashboards, authentication/OAuth flows, and responsive storefronts.</p>
       <code>React</code> <code>Next.js</code> <code>NestJS</code> <code>Node.js</code> <code>TypeScript</code> <code>PostgreSQL</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🔄 Data Pipelines & BI</h4>
-      <p>Automated ETL workflows, API extraction, CSV/dataset cleaning, statistical modeling, and interactive reporting dashboards.</p>
+      <h4>📊 Data Pipelines & Analytics</h4>
+      <p>Automated ETL pipelines, API data extraction, dataset cleaning/merging, statistical analysis, and BI dashboards.</p>
       <code>Python</code> <code>R</code> <code>SQL</code> <code>Pandas</code> <code>Power BI</code> <code>Looker Studio</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 AI & Browser Automation</h4>
-      <p>LLM-powered assistants, intelligent workflows, and headless browser scraping/automation for repetitive web operations.</p>
-      <code>Gemini API</code> <code>ML</code> <code>Playwright</code> <code>Selenium</code> <code>BeautifulSoup</code>
+      <h4>🤖 AI & Process Automation</h4>
+      <p>AI assistants, intelligent workflows, and browser/web automation for repeatable operations.</p>
+      <code>Gemini API</code> <code>Machine Learning</code> <code>Playwright</code> <code>Selenium</code> <code>BeautifulSoup</code>
     </td>
     <td width="50%" valign="top">
-      <h4>☁️ Cloud, UI & Delivery</h4>
-      <p>Containerized services, media/storage integrations, and crisp mobile-first interfaces with motion polish.</p>
+      <h4>☁️ Cloud, Storage & UI Craft</h4>
+      <p>Containerized deployments, media/auth services, and sharp mobile-first interfaces.</p>
       <code>Docker</code> <code>Supabase</code> <code>Cloudinary</code> <code>Tailwind</code> <code>DaisyUI</code> <code>Framer Motion</code>
     </td>
   </tr>
@@ -52,66 +62,66 @@
 
 <br>
 
-### 🧩 Core Stack
+### 🧩 Stack & Tooling
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,r,java,react,nextjs,nestjs,nodejs,postgres,docker,git,github,tailwind,figma&perline=8" alt="Tech Stack Icons" />
 </p>
 <p align="center">
-  <sub>Also working daily with: <b>ODK</b> · <b>Supabase</b> · <b>Cloudinary</b> · <b>Brevo</b> · <b>DaisyUI</b> · <b>Framer Motion</b> · <b>Power BI</b> · <b>Looker Studio</b> · <b>Playwright</b> · <b>Selenium</b> · <b>Gemini API</b></sub>
+  <sub><b>Also used regularly:</b> <code>TypeORM</code> · <code>Supabase</code> · <code>Cloudinary</code> · <code>Brevo</code> · <code>DaisyUI</code> · <code>Framer Motion</code> · <code>Power BI</code> · <code>Looker Studio</code> · <code>Playwright</code> · <code>Selenium</code> · <code>BeautifulSoup</code> · <code>ODK</code> · <code>WordPress</code> · <code>Canva</code></sub>
 </p>
 
 <br>
 
-### 🚀 Selected Work
+### 🚀 Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🎛️ Portfolio Command Center</h4>
-      <p>Full-stack command hub with role-based dashboards, AI chatbot, email verification, Google OAuth, and a Python data pipeline.</p>
+      <p>Full-stack portfolio featuring role-based dashboards, AI chatbot, email verification, Google OAuth, and a Python-powered data pipeline.</p>
       <sub><code>React</code> · <code>NestJS</code> · <code>PostgreSQL</code> · <code>Tailwind</code> · <code>Cloudinary</code> · <code>Brevo</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ ONA-to-Sheets ETL Pipeline</h4>
-      <p>Automated Python pipeline pulling ONA API form data, cleaning/merging CSVs, and pushing to Google Sheets with a Superadmin control dashboard.</p>
-      <sub><code>Python</code> · <code>REST APIs</code> · <code>ETL</code> · <code>Google Sheets</code></sub>
+      <h4>⚙️ ONA Data Pipeline</h4>
+      <p>Python ETL pipeline pulling form data from the ONA API, cleaning/merging CSVs, and uploading to Google Sheets with a Superadmin control dashboard.</p>
+      <sub><code>Python</code> · <code>ONA API</code> · <code>ETL</code> · <code>Google Sheets</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🛒 Mabel's Okpa</h4>
-      <p>E-commerce storefront for traditional snacks engineered for fast, mobile-first ordering and a smooth customer flow.</p>
-      <sub><code>Web Storefront</code> · <code>Mobile-First UI</code> · <code>E-Commerce</code></sub>
+      <p>E-commerce storefront for traditional snacks designed for fast, mobile-friendly browsing and ordering.</p>
+      <sub><code>E-Commerce</code> · <code>Storefront</code> · <code>UI/UX</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🌾 OGFIMS Dashboard</h4>
-      <p>Data analysis and visualization platform built for the Ogun State Farmer Information Management System.</p>
-      <sub><code>Data Analytics</code> · <code>Visualization</code> · <code>Agri-Data</code></sub>
+      <p>Data analysis and visualization tool built for the Ogun State Farmer Information Management System.</p>
+      <sub><code>Data Analysis</code> · <code>Visualization</code> · <code>Agri-Systems</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🌱 Cocoa Seed Tracker</h4>
-      <p>Platform, field data-collection tools, analytics, and visual reporting for tracking cocoa seed distribution and management.</p>
-      <sub><code>Data Collection</code> · <code>Analytics</code> · <code>Tracking</code></sub>
+      <p>Site development, data-collection tools, data analysis, and visual reporting for cocoa seed management.</p>
+      <sub><code>Web Development</code> · <code>Data Collection</code> · <code>Analytics</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🔬 Lab Network</h4>
-      <p>Collaborative hub connecting plant scientists, diagnostic labs, and field researchers to share findings and observations.</p>
-      <sub><code>Collaboration Platform</code> · <code>Research</code> · <code>Web App</code></sub>
+      <p>Collaborative platform for plant scientists, diagnostic labs, and field experts to share observations and research.</p>
+      <sub><code>Collaboration</code> · <code>Research Platform</code> · <code>Full-Stack</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🕵️ Hush</h4>
-      <p>Social deduction & spy game supporting up to 15 players with dynamic role assignment and round mechanics.</p>
-      <sub><code>Multiplayer</code> · <code>Interactive UX</code> · <code>Game Logic</code></sub>
+      <p>Social deduction spy game for up to 15 players featuring role selection and deduction mechanics.</p>
+      <sub><code>Multiplayer</code> · <code>Game Mechanics</code> · <code>Interactive UI</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4>✨ BBTV Alliance & Jaynstan Espire</h4>
-      <p><b>BBTV Alliance:</b> Project website design & maintenance.<br><b>Jaynstan Espire:</b> Creative hub built for visionaries.</p>
-      <sub><code>Web Design</code> · <code>Maintenance</code> · <code>Creative Hub</code></sub>
+      <p><b>BBTV Alliance:</b> Designed and maintained the project website.<br><b>Jaynstan Espire:</b> Creative hub built for visionaries.</p>
+      <sub><code>Web Design</code> · <code>Maintenance</code> · <code>Creative Platforms</code></sub>
     </td>
   </tr>
 </table>
@@ -119,7 +129,7 @@
 <br>
 
 <details>
-<summary><b>🏅 Certifications & Recognitions (11)</b> — <i>Click to expand</i></summary>
+<summary><b>🏅 Certifications (11)</b> — <i>Expand list</i></summary>
 <br>
 
 - **Institutional Data Protection and Cyber Resilience** — *Cybersecure Nigeria (Nov 2026)*
@@ -138,14 +148,15 @@
 
 <br>
 
-### 📡 Connect
+### 📫 Contact
 
 <p align="center">
   <b>Email:</b> <a href="mailto:higboko@gmail.com">higboko@gmail.com</a> &nbsp;•&nbsp;
   <b>Phone:</b> +234-916-040-9456 &nbsp;•&nbsp;
-  <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/hector-ignatius">/in/hector-ignatius</a>
+  <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/hector-ignatius">linkedin.com/in/hector-ignatius</a> &nbsp;•&nbsp;
+  <b>GitHub:</b> <a href="https://github.com/higna">github.com/higna</a>
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:990906,50:e35a28,100:ffc038&height=12&section=footer" alt="Accent Bar" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:990906,45:e35a28,100:ffc038&height=110&section=footer&animation=twinkling" alt="Animated Footer Wave" width="100%" />
 </div>
